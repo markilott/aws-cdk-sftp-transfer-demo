@@ -11,21 +11,21 @@
     "author": "Mark Ilott",
     "license": "MIT",
     "devDependencies": {
-        "@aws-sdk/client-s3": "^3.1156.0",
-        "@aws-sdk/client-secrets-manager": "^3.1156.0",
-        "@aws-sdk/client-transfer": "^3.1156.0",
+        "@aws-sdk/client-s3": "^3.1195.0",
+        "@aws-sdk/client-secrets-manager": "^3.1195.0",
+        "@aws-sdk/client-transfer": "^3.1195.0",
         "@eslint/js": "^10.0.1",
-        "@types/aws-lambda": "^8.10.164",
-        "@types/node": "^24.19.2",
+        "@types/aws-lambda": "^8.10.166",
+        "@types/node": "^24.19.5",
         "esbuild": "^0.28.2",
-        "eslint": "^10.13.0",
-        "globals": "^17.13.0",
+        "eslint": "^10.17.0",
+        "globals": "^17.15.1",
         "ts-node": "^10.9.2",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.72.0"
+        "typescript-eslint": "^8.77.0"
     },
     "dependencies": {
-        "aws-cdk-lib": "^2.274.0",
+        "aws-cdk-lib": "^2.279.0",
         "constructs": "^10.8.1",
         "source-map-support": "^0.5.21"
     }
